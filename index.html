@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Aquariu’s – Pizzas, porções e pastéis</title>
+<meta name="claude:search" content="Site de cardápio do Aquariu’s, restaurante e pizzaria com delivery. Mostra pizzas salgadas e doces, porções, pastéis, sucos e bebidas com preços, e leva o cliente a pedir pelo WhatsApp. Visual em azul-marinho e dourado.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f5f8;--ink:#0f1d3a;--mute:#56627d;--gold:#a97a1f;--line:#cfd6e2;--navy:#0f1d3a;--gold-l:#e2bd6a;--card:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1429;--ink:#eef1f7;--mute:#9aa6c4;--gold:#dcb25c;--line:#27355c;--navy:#08101f;--card:#111d3a}}
+:root[data-theme="dark"]{--bg:#0b1429;--ink:#eef1f7;--mute:#9aa6c4;--gold:#dcb25c;--line:#27355c;--navy:#08101f;--card:#111d3a}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hero{background:var(--navy);color:#f3f5f8;padding:56px 22px 0;position:relative;overflow:hidden}
+.hero .in{max-width:900px;margin:0 auto}
+.hero h1{font-size:clamp(3.4rem,15vw,7.5rem);line-height:.95;letter-spacing:-.01em}
+.hero p{max-width:30em;font-size:1.1rem;color:#c5cde0;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#04230f;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:1.05rem}
+.btn svg{width:22px;height:22px}
+.sub{margin-top:14px;font-size:.95rem;color:#9fb0d4}
+.seal{position:absolute;right:18px;top:18px;width:92px;height:92px;border:1.5px solid var(--gold-l);border-radius:50%;display:grid;place-content:center;text-align:center;color:var(--gold-l);font:400 .8rem/1.15 'DM Serif Display',serif;transform:rotate(8deg)}
+.wave{display:block;width:100%;height:46px;margin-top:34px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{max-width:900px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 14px}
+nav button{flex:none;font:500 1rem Figtree,sans-serif;color:var(--mute);background:none;border:0;border-radius:999px;padding:8px 16px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--navy);color:#f3f5f8}
+main{max-width:900px;margin:0 auto;padding:26px 18px 120px}
+.hint{color:var(--mute);font-size:.92rem;margin:0 0 22px}
+section[hidden]{display:none}
+.grp{margin:0 0 38px}
+.grp h2{font-size:1.9rem;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--gold);padding-bottom:8px;margin-bottom:6px}
+.grp h2 small{font:500 .82rem Figtree,sans-serif;color:var(--gold);display:flex;gap:0}
+.grp h2 small span{width:76px;text-align:right}
+.row{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dotted var(--line)}
+.nm{flex:1;min-width:0}
+.nm b{font-weight:700}
+.nm em{display:block;font-style:normal;color:var(--mute);font-size:.88rem;line-height:1.35}
+.pr{display:flex}
+.pr a,.pr i{width:76px;text-align:right;font-variant-numeric:tabular-nums;text-decoration:none;font-weight:700;padding:4px 0}
+.pr i{font-style:normal;color:var(--line);font-weight:400}
+.pr a:hover{color:var(--gold)}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));background:#25d366;color:#04230f;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 4px 16px rgba(0,0,0,.3)}
+.fab svg{width:30px;height:30px}
+footer{background:var(--navy);color:#c5cde0;text-align:center;padding:30px 20px calc(30px + env(safe-area-inset-bottom,0px))}
+footer b{font:400 1.6rem 'DM Serif Display',serif;color:#f3f5f8;display:block}
+@media (max-width:520px){.pr a,.pr i,.grp h2 small span{width:62px}.seal{width:76px;height:76px;font-size:.68rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="seal">massa<br>artesanal<br>fermentação<br>natural</div>
+ <div class="in">
+  <h1>Aquariu’s</h1>
+  <p>Pizzas de massa artesanal, porções, pastéis e comida japonesa. Peça pelo WhatsApp e receba em casa.</p>
+  <a class="btn" href="https://wa.me/5518997928070?text=Ol%C3%A1%2C%20Aquariu%E2%80%99s!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.200-.7-2.700-1.100-4.400-3.800-4.600-4-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.400-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.100.1.600-.1 1.200z"/></svg>Pedir pelo WhatsApp</a>
+  <div class="sub">(18) 99792-8070 · Delivery rápido</div>
+  <svg class="wave" viewBox="0 0 900 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24c75 0 75-14 150-14s75 28 150 28 75-28 150-28 75 14 150 14 75-14 150-14 75 14 150 14v22H0z" fill="var(--bg)"/></svg>
+ </div>
+</header>
+<nav><div class="in" role="tablist" id="tabs"></div></nav>
+<main>
+ <p class="hint">Toque em um preço para pedir esse item pelo WhatsApp.</p>
+ <div id="menu"></div>
+</main>
+<a class="fab" href="https://wa.me/5518997928070" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.200-.7-2.700-1.100-4.400-3.800-4.600-4-.1-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.3.400-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.100.1.600-.1 1.200z"/></svg></a>
+<footer><b>Obrigado, volte sempre!</b>Peça, relaxe e aproveite o melhor. · (18) 99792-8070</footer>
+<script>
+const P=[[ "Muçarela","muçarela, tomate, azeitona",43],["Calabresa 1","muçarela, calabresa, cebola, tomate, azeitona",43],["Calabresa 2","muçarela, calabresa, tomate, bacon, alho frito, cebola",47],["Catupresa","muçarela, calabresa, milho, catupiry, azeitona",47],["Modacasa","muçarela, calabresa, cebola, tomate, milho, ervilha, palmito, azeitona",47],["Moda do Chef","muçarela, frango desfiado, calabresa moída, ovo",47],["Lombo","muçarela, lombo, catupiry, azeitona",50],["Grega","muçarela, presunto, palmito, tomate, azeitona, cebola",47],["Portuguesa","muçarela, cebola, tomate, milho, ervilha, ovo, azeitona",47],["4 Queijos","muçarela, catupiry, provolone, parmesão",47],["Brócolis c/ bacon ou catupiry","muçarela, brócolis, bacon ou catupiry",47],["Strogonoff Frango","muçarela, strogonoff de frango, batata palha",50],["Strogonoff Carne","muçarela, strogonoff de carne, batata palha",50],["Cat Frango","muçarela, frango desfiado, milho, catupiry, azeitona",47],["Filé com Muçarela","muçarela, filé mignon, tomate, azeitona",50],["Bauru","muçarela, presunto, tomate, azeitona",43],["Baiana","muçarela, calabresa moída, ovo, bacon, catupiry, pimenta, cebola",47],["Margarita","muçarela, manjericão, tomate, parmesão",43],["Galinhada","muçarela, frango desfiado, milho, ovo, cheddar",47],["Atum","muçarela, atum, cebola, milho, ervilha, tomate, azeitona",47],["Palmito","muçarela, palmito, tomate, azeitona",43],["Costela","muçarela, costela desfiada, tomate, cebola, catupiry",50]].map(([n,d,m])=>[n,d,m,m+10]);
+const D=[["Mista","chocolate preto, chocolate branco, morango"],["Brigadeiro","chocolate preto, granulado"],["Confete","chocolate preto, confete"]].map(([n,d])=>[n,d,43,53]);
+const S=[["Batata",0,30,35],["Batata c/ cheddar e bacon",0,40,45],["Batata c/ muçarela e bacon",0,40,45],["Batata com muçarela",0,40,45],["Frango frito (passarinho)",0,40,60],["Frango frito (filé empanado)",0,40,60],["Costelinha de porco",0,0,60],["Panceta frita",0,30,50],["Peixe frito (filé de tilápia)",0,55,70],["Peixe frito (filé de porquinho)",0,50,60],["Sashimi (filé de tilápia)",0,55,70],["Presunto e queijo",0,20,30],["Salame",0,23,0],["Frios","presunto, queijo, salame, palmito e azeitona",0,45],["Teppanyaki (contra-filé ou lombo)",0,60,80],["Teppanyaki (picanha ou filé mignon)",0,70,90],["Teppanyaki (filé de tilápia)",0,60,80],["Yakissoba (carne, frango ou mista)",0,40,60],["Yakissoba frito (carne, frango ou mista)",0,45,65],["Contra filé na chapa",0,50,70],["Nikodon",0,0,35],["Kare udon",0,0,35],["Udon",0,0,35],["Risoto de legumes",0,25,30],["Arroz",0,10,15],["Salada mista","alface, tomate e cebola",0,20],["Legumes na manteiga",0,0,20],["Jantinha","arroz, bife, ovo frito e salada de alface e tomate",0,30]];
+const pas=(l,p)=>l.split(",").map(n=>[n.trim(),0,p]);
+const T=[
+["Pizzas",[["Salgadas","Média|Grande",P],["Doces","Média|Grande",D]]],
+["Porções",[["Porções","Meia|Inteira",S]]],
+["Pastéis",[["Pastéis","",[...pas("Carne,Pizza,Queijo,Frango c/ catupiry,Frango c/ cheddar,Frango c/ queijo,Misto,Presunto e queijo,Calabresa,Palmito c/ queijo",13),...pas("X Tudo,Cachorro quente,Brócolis queijo e bacon,Costela",15)]]]],
+["Bebidas",[["Sucos","Copo|Jarra",["Laranja","Acerola","Maracujá","Abacaxi c/ hortelã"].map(n=>[n,0,8,15])],["Cervejas","",[["Brahma, Skol, Antarctica",0,10],["Império, Amstel",0,10],["Antarctica original",0,12],["Heineken",0,15]]],["Refrigerantes e água","",[["Coca-Cola 1 L",0,10],["Coca-Cola 2 L",0,15],["Vencetex 2 L",0,10],["Latas",0,6],["Água com gás",0,4],["Água sem gás",0,3]]]]]
+];
+const W="https://wa.me/5518997928070?text=";
+const fmt=v=>v.toFixed(2).replace(".",",");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function price(name,size,v,isT){if(!v)return'<i>–</i>';
+ const msg="Olá, Aquariu’s! Quero pedir: "+name+(size?" ("+size+")":"")+" – R$ "+fmt(v);
+ return'<a href="'+W+encodeURIComponent(msg)+'" target="_blank" rel="noopener">'+fmt(v)+'</a>'}
+const tabs=document.getElementById("tabs"),menu=document.getElementById("menu");
+T.forEach(([t,groups],i)=>{
+ const b=document.createElement("button");b.textContent=t;b.setAttribute("role","tab");b.dataset.i=i;tabs.appendChild(b);
+ const s=document.createElement("section");s.id="s"+i;s.hidden=i>0;
+ s.innerHTML=groups.map(([g,cols,items])=>{
+  const c=cols?cols.split("|"):[];
+  return'<div class="grp"><h2>'+esc(g)+(c.length?'<small>'+c.map(x=>'<span>'+x+'</span>').join("")+'</small>':'')+'</h2>'+
+  items.map(it=>{
+   const n=it[0],d=it[1],a=it[2],z=it[3];
+   const two=c.length===2;
+   const pr=two?price(n,c[0].toLowerCase(),a)+price(n,c[1].toLowerCase(),z):price(n,"",a);
+   return'<div class="row"><div class="nm"><b>'+esc(n)+'</b>'+(d?'<em>'+esc(d)+'</em>':'')+'</div><div class="pr">'+pr+'</div></div>'}).join("")+'</div>'}).join("");
+ menu.appendChild(s)});
+function show(i){[...tabs.children].forEach((b,j)=>b.setAttribute("aria-selected",j==i));
+ T.forEach((_,j)=>document.getElementById("s"+j).hidden=j!=i);window.scrollTo({top:Math.max(0,document.querySelector("nav").offsetTop-4)})}
+tabs.addEventListener("click",e=>{if(e.target.dataset.i!=null)show(+e.target.dataset.i)});
+[...tabs.children][0].setAttribute("aria-selected",true);
+</script>
+</body>
+</html>
